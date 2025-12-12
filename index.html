@@ -1,0 +1,51 @@
+<html>
+
+<head>
+    <style>
+        body.dark {
+            color: rgb(252, 252, 252);
+            background: rgb(0, 253, 253);
+        }
+
+        button {
+            display: block;
+            margin: 5px;
+        }
+
+        .textEntry {
+            margin-top: 12px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Hobbies
+
+    </h1>
+    <p id="story">Do you know what are hobbies? Hobbies are enjoyable activities people do regularly in their free time
+        for pleasure, relaxation, or personal growth,
+        outside of work or obligations, ranging from creative pursuits (painting, music) and physical activities
+        (sports,
+        hiking) to collecting, reading, or gaming, helping reduce stress and build skills.</p>
+    <button onclick="goDark()">Get in the mood</button>
+    <div class="textEntry">Write your Hobbies: <input type="text" id="name"></div>
+    <button onclick="typeAndScream()">Click me After writing your Hobbies!</button>
+    <button onclick="finishTheStory()">Click me If you want to know my hobbies</button>
+
+    <script>
+        function typeAndScream() {
+            var personName = document.getElementById("name").value;
+            alert("Thats a nice hobbie")
+        }
+        function goDark() {
+            document.body.className = "dark";
+        }
+        function finishTheStory() {
+            document.getElementById("story").innerHTML = "My hobbies are - Playing Football, badminton, with my friends, Basketball!";
+        }
+    </script>
+</body>
+
+</html>
